@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrueExif — Offline Lossless EXIF &amp; GPS Privacy Scrubber</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", sans-serif;
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 22px;
+      line-height: 1.65;
+      color: #1d1d1f;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f5f5f7; background: #0f141d; }
+      .card { background: #182130; border-color: #263349; }
+      .badge { background: rgba(16, 185, 129, 0.16); color: #34d399; }
+      a { color: #60a5fa; }
+      footer { color: #94a3b8; }
+    }
+    header { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
+    header img { width: 64px; height: 64px; border-radius: 16px; }
+    h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
+    .subtitle { margin: 6px 0 0; color: #6e6e73; font-size: 1.05rem; }
+    .badge {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #1b5e20;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 28px 0;
+    }
+    .card {
+      padding: 18px;
+      border-radius: 14px;
+      background: #f5f7fa;
+      border: 1px solid #e5e7eb;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1rem; }
+    .card p { margin: 0; font-size: 0.92rem; opacity: 0.85; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; font-weight: 500; }
+    footer { margin-top: 48px; font-size: 0.85rem; color: #6e6e73; }
+  </style>
+</head>
+<body>
+  <span class="badge">100% Offline • Zero Network Requests • Byte-Level Lossless</span>
+  <header>
+    <img src="favicon.svg" alt="TrueExif App Icon" />
+    <div>
+      <h1>TrueExif</h1>
+      <p class="subtitle">Lossless EXIF Metadata Editor &amp; GPS Privacy Scrubber for macOS &amp; iOS</p>
+    </div>
+  </header>
+
+  <p>Inspect hidden GPS coordinates, camera serial numbers, embedded EXIF thumbnails, MakerNotes, and PNG text chunks completely offline—then strip or edit metadata without re-compressing a single pixel.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>True Lossless Pixels</h3>
+      <p>Powered by Apple ImageIO lossless copy pipelines so JPEG, HEIC, and PNG pixels stay 100% bit-exact.</p>
+    </div>
+    <div class="card">
+      <h3>Sensitive Data Audit</h3>
+      <p>Instant photo preview with risk-ranked privacy alerts and a 100% offline vector coordinate map.</p>
+    </div>
+    <div class="card">
+      <h3>Batch &amp; 6 Languages</h3>
+      <p>Pro batch folder processing, timezone shift, and built-in English, 中文, Deutsch, Français, 日本語, and 한국어.</p>
+    </div>
+  </div>
+
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support &amp; FAQ</a>
+    <a href="https://github.com/wyj0915-hue/TrueExif-docs/issues">Report an Issue / Feedback</a>
+  </nav>
+
+  <footer>© 2026 TrueExif. All rights reserved.</footer>
+</body>
+</html>
